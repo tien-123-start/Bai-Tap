@@ -3,7 +3,37 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaiTap.api", "src\BaiTap.api\BaiTap.api.csproj", "{5DFB6869-81CE-4FE2-8A22-5D96CFA741A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaiTap.Core", "src\BaiTap.Core\BaiTap.Core.csproj", "{F7948ADC-BAFE-4C67-A191-E8FF9EE6685D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaiTap.Data", "src\BaiTap.Data\BaiTap.Data.csproj", "{C7150EFE-8C02-4C6C-8FC8-287F62BC4A40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaiTap.WebApp", "src\BaiTap.WebApp\BaiTap.WebApp.csproj", "{22EF0189-360E-4C60-B576-064207CB393E}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DFB6869-81CE-4FE2-8A22-5D96CFA741A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DFB6869-81CE-4FE2-8A22-5D96CFA741A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DFB6869-81CE-4FE2-8A22-5D96CFA741A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DFB6869-81CE-4FE2-8A22-5D96CFA741A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7948ADC-BAFE-4C67-A191-E8FF9EE6685D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7948ADC-BAFE-4C67-A191-E8FF9EE6685D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7948ADC-BAFE-4C67-A191-E8FF9EE6685D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7948ADC-BAFE-4C67-A191-E8FF9EE6685D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7150EFE-8C02-4C6C-8FC8-287F62BC4A40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7150EFE-8C02-4C6C-8FC8-287F62BC4A40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7150EFE-8C02-4C6C-8FC8-287F62BC4A40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7150EFE-8C02-4C6C-8FC8-287F62BC4A40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22EF0189-360E-4C60-B576-064207CB393E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22EF0189-360E-4C60-B576-064207CB393E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22EF0189-360E-4C60-B576-064207CB393E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22EF0189-360E-4C60-B576-064207CB393E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
